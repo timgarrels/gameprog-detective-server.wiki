@@ -2,5 +2,5 @@
 
 Erzeugt einen neuen, einzigartigen User
 
-URL: `operation=register`  
+URL: `users/register`  
 Response: `userID (string)`
