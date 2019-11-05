@@ -9,12 +9,12 @@ Response: `userID (ObjectId)`
 
 Lists all data available for a user
 
-URL: `/user/<userId>`
+URL: `/user/<userId>`  
 Response: `jsonArray containing {_id: {$oid: <actual_id>}} values`
 
 List all existing users
 
-URL: `/user/all`
+URL: `/user/all`  
 Response: `Json Dict`
 
 ### List Clues
