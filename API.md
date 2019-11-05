@@ -4,14 +4,14 @@
 
 Creates a new unique user
 
-URL: `user`  
+URL: `/user/create`  
 Response: `userID (Base64String)`
 
 ### List Clues
 
 Returns the discovered clues (with only the key) for the user with the given id
 
-URL: `user/{userid}/list-clues`  
+URL: `/user/{userid}/list-clues`  
 Param `userid (Base64String)`: The user to fetch for  
 Response: `clues (Clue[])`
 
