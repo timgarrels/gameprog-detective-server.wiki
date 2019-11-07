@@ -2,12 +2,12 @@
 
 ### User API
 
-Creates a new unique user
+Creates a new unique user in the DB and returns the userId
 
 URL: `/user/create`  
-Response: `userID (ObjectId)`
+Response: `userId (int)`
 
-Lists all data available for a user
+Lists all data available for a user (currently only the userId)
 
 URL: `/user/<userId>`  
 Response: `jsonArray containing {_id: {$oid: <actual_id>}} values`
@@ -15,7 +15,14 @@ Response: `jsonArray containing {_id: {$oid: <actual_id>}} values`
 List all existing users
 
 URL: `/user/all`  
-Response: `Json Dict`
+Response: `A list containing all userId's (list of ints)`
+
+### Data API
+
+Post json data about a user
+URL: `user/<user_id>/data' (only POST Requests)
+Takes json with a `type` field
+Response: Nothing
 
 ### List Clues
 
