@@ -56,7 +56,7 @@ Response:
 ### Spied User Data
 
 #### Post spied User Data
-- [ ] Implemented in Server
+- [x] Implemented in Server
 - [ ] Implemented in Àpp
 - [ ] Implemented in Bot
 
