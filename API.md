@@ -1,6 +1,6 @@
 # API
 
-### User API
+### User
 
 #### Create user
 - [x] Implemented in Server
@@ -36,7 +36,7 @@ Response:
 
 Creates the association between userId and a Telegram account. Last part of the register handshake
 
-URL: `/user/<user_id>/register/<telegram_handle>`
+URL: `/user/<user_id>/register/<telegram_handle>`  
 Response: `Status(200)` if successful, `Status(400)` else-wise
 
 #### List all existing userIds
@@ -50,12 +50,32 @@ Response:
 }
 ```
 
-### Data API
+### Spied User Data
 
+#### Post spied User Data
 Post json data about a user
-URL: `user/<user_id>/data' (only POST Requests)
-Takes json with a `type` field
-Response: Nothing
+URL: `POST`: `user/<user_id>/data'
+Body:
+```json
+{
+    "origin": "app" || "bot",
+    "data": {
+        "contacts"?: [{
+            "firstname": string,
+            "lastname": string}]
+    }
+}
+Response: `Status(200)` is successful, `Status(400)` else-wise
+
+#### Get spied User Data
+
+Get json data about a user
+URL: `user/<user_id>/data/<datatype>'
+Response: 
+```json
+[{Dict representing the datatype}]
+``` if successful,  
+`Status(400)` else-wise
 
 ### List Clues
 
