@@ -87,7 +87,8 @@ Param: `datatype: string`
 Response: 
 ```json
 [{Dict representing the datatype}]
-``` if successful,  
+```
+if successful,  
 `Status(400)` else-wise
 
 ### List Clues
