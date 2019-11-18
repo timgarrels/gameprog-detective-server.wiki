@@ -30,6 +30,15 @@ Response:
 }
 ```
 
+#### Register telegram handle for user
+- [x] Implemented in Server
+- [x] Implemented in Bot
+
+Creates the association between userId and a Telegram account. Last part of the register handshake
+
+URL: `/user/<user_id>/register/<telegram_handle>`
+Response: `Status(200)` if successful, `Status(400)` else-wise
+
 #### List all existing userIds
 - [ ] Implemented in Server
 
