@@ -22,6 +22,7 @@ Response:
 Lists all data available for a user (currently only the userId)
 
 URL: `/user/<userId>`  
+Param: `userId: int`    
 Response:
 ```json
 {
@@ -36,7 +37,9 @@ Response:
 
 Creates the association between userId and a Telegram account. Last part of the register handshake
 
-URL: `/user/<user_id>/register/<telegram_handle>`  
+URL: `/user/<userId>/register/<telegramHandle>`  
+Param: `userId: int`  
+Param: `telegramHandle: string`  
 Response: `Status(200)` if successful, `Status(400)` else-wise
 
 #### List all existing userIds
@@ -53,8 +56,13 @@ Response:
 ### Spied User Data
 
 #### Post spied User Data
+- [ ] Implemented in Server
+- [ ] Implemented in Àpp
+- [ ] Implemented in Bot
+
 Post json data about a user
-URL: `POST`: `user/<user_id>/data'
+URL: `POST`: `user/<userId>/data'
+Param: `userId: int`  
 Body:
 ```json
 {
@@ -65,12 +73,16 @@ Body:
             "lastname": string}]
     }
 }
+```
 Response: `Status(200)` is successful, `Status(400)` else-wise
 
 #### Get spied User Data
+- [ ] Implemented in Server
 
 Get json data about a user
-URL: `user/<user_id>/data/<datatype>'
+URL: `user/<userId>/data/<datatype>'  
+Param: `userId: int`  
+Param: `datatype: string`  
 Response: 
 ```json
 [{Dict representing the datatype}]
@@ -78,39 +90,18 @@ Response:
 `Status(400)` else-wise
 
 ### List Clues
+- [ ] Implemented in Server
+- [ ] Implemented in App
 
-Returns the discovered clues (with only the key) for the user with the given id
+Returns discovered clues for the given userId
 
-URL: `/user/{userid}/list-clues`  
-Param `userid (Base64String)`: The user to fetch for  
-Response: `clues (Clue[])`
-
-### List Personalized Clues
-
-Returns the discovered personalized clues (key + display text) for the user with the given id
-
-URL: `user/{userid}/list-personalized-clues`  
-Param `userid (Base64String)`: The user to fetch for  
-Response: `clues (PersonalizedClue[])`
-
-### Get Personalization for a Clue
-
-Return the personialized clue from a key
-
-URL: `user/{userid}/personalized-clue/{clue}`  
-Param `userid (Base64String)`: The user to fetch for  
-Param `clue (Clue)`: The clue to fetch the personalization for  
-Response: `clue (PersonalizedClue)`
-
-# Datatypes
-
-Datatypes are encoded as JSON
-
-### Clue
-
-- `key (Base64String)`
-
-### PersonalizedClue
-
-- `key (Base64String)`
-- `text (Base64String)`
+URL: `/user/<userId>/clues`  
+Param: `userId: int`  
+Response:
+```json
+[{
+    "personalized": bool,
+    "name": string,
+    "text": string
+}]
+```
