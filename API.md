@@ -9,7 +9,8 @@
 Creates a new unique user in the DB and returns the userId
 
 URL: `/user/create`  
-Response: ```json
+Response:
+```json
 {
     "userId": int
 }
