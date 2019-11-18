@@ -43,7 +43,7 @@ Param: `telegramHandle: string`
 Response: `Status(200)` if successful, `Status(400)` else-wise
 
 #### List all existing userIds
-- [ ] Implemented in Server
+- [x] Implemented in Server
 
 URL: `/user/all`  
 Response:
