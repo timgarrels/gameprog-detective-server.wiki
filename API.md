@@ -3,9 +3,8 @@
 ### User API
 
 #### Create user
-- [ ] Implemented in Server
-- [ ] Implemented in App
-- [ ] Implemented in Bot
+- [x] Implemented in Server
+- [x] Implemented in App
 
 Creates a new unique user in the DB and returns the userId
 
