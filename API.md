@@ -24,7 +24,13 @@ Response:
 Lists all data available for a user (currently only the userId)
 
 URL: `/user/<userId>`  
-Response: `jsonArray containing {_id: {$oid: <actual_id>}} values`
+Response:
+```json
+{
+    "telegramHandle": string,
+    "userId": int
+}
+```
 
 #### List all existing user ids
 - [ ] Implemented in Server
