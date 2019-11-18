@@ -74,6 +74,7 @@ Body:
     }
 }
 ```
+
 Response: `Status(200)` is successful, `Status(400)` else-wise
 
 #### Get spied User Data
