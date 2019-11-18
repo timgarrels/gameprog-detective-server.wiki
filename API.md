@@ -17,9 +17,7 @@ Response:
 ```
 
 #### List user data
-- [ ] Implemented in Server
-- [ ] Implemented in App
-- [ ] Implemented in Bot
+- [x] Implemented in Server
 
 Lists all data available for a user (currently only the userId)
 
@@ -32,14 +30,16 @@ Response:
 }
 ```
 
-#### List all existing user ids
+#### List all existing userIds
 - [ ] Implemented in Server
-- [ ] Implemented in App
-- [ ] Implemented in Bot
-
 
 URL: `/user/all`  
-Response: `A list containing all userId's (list of ints)`
+Response:
+```json
+{
+    "userIds": [int]
+}
+```
 
 ### Data API
 
