@@ -60,8 +60,8 @@ Response:
 - [ ] Implemented in Àpp
 - [ ] Implemented in Bot
 
-Post json data about a user
-URL: `POST`: `user/<userId>/data'
+Post json data about a user  
+URL: `POST`: `user/<userId>/data'  
 Param: `userId: int`  
 Body:
 ```json
@@ -78,7 +78,7 @@ Body:
 Response: `Status(200)` is successful, `Status(400)` else-wise
 
 #### Get spied User Data
-- [ ] Implemented in Server
+- [x] Implemented in Server
 
 Get json data about a user
 URL: `user/<userId>/data/<datatype>'  
