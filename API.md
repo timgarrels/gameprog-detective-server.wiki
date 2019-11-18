@@ -81,7 +81,7 @@ Response: `Status(200)` is successful, `Status(400)` else-wise
 - [x] Implemented in Server
 
 Get json data about a user
-URL: `user/<userId>/data/<datatype>'  
+URL: `user/<userId>/data/<datatype>`  
 Param: `userId: int`  
 Param: `datatype: string`  
 Response: 
