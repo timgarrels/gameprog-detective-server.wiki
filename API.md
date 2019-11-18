@@ -2,17 +2,31 @@
 
 ### User API
 
+#### Create user
+- [ ] Implemented in Server
+- [ ] Implemented in App
+- [ ] Implemented in Bot
+
 Creates a new unique user in the DB and returns the userId
 
 URL: `/user/create`  
 Response: `userId (int)`
+
+#### List user data
+- [ ] Implemented in Server
+- [ ] Implemented in App
+- [ ] Implemented in Bot
 
 Lists all data available for a user (currently only the userId)
 
 URL: `/user/<userId>`  
 Response: `jsonArray containing {_id: {$oid: <actual_id>}} values`
 
-List all existing users
+#### List all existing user ids
+- [ ] Implemented in Server
+- [ ] Implemented in App
+- [ ] Implemented in Bot
+
 
 URL: `/user/all`  
 Response: `A list containing all userId's (list of ints)`
