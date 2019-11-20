@@ -26,7 +26,7 @@ Param: `userId: int`
 Response:
 ```json
 {
-    "telegramHandle": string,
+    "registerURL": string,
     "userId": int
 }
 ```
@@ -37,9 +37,9 @@ Response:
 
 Creates the association between userId and a Telegram account. Last part of the register handshake
 
-URL: `/user/<userId>/register/<telegramHandle>`  
-Param: `userId: int`  
+URL: `/user/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`  
 Param: `telegramHandle: string`  
+Param: `telegramStartToken: string`  
 Response: `Status(200)` if successful, `Status(400)` else-wise
 
 #### List all existing userIds
