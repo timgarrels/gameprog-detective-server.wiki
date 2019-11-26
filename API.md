@@ -13,6 +13,7 @@ Response:
 ```json
 {
     "userId": int
+    "registerURL": string
 }
 ```
 
