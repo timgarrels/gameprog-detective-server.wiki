@@ -32,6 +32,16 @@ Response:
 }
 ```
 
+#### Needs User Data
+- [X] Implemented in App
+- [ ] Implemented in Server
+
+returns if user data is needed and which  
+
+URL: `/user/<userid>/needs_data`  
+Param: `userId: int`  
+Response: `calendar` | `contacts` | `location` | `no` (any other string)  
+
 #### Register telegram handle for user
 - [x] Implemented in Server
 - [x] Implemented in Bot
