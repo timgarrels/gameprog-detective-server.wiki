@@ -1,9 +1,9 @@
 The story of our game is organized in storypoints.
 Each user is exactly at one storypoint at a time.
 A storypoint consists of
-1. `storypoint_id: int`
+1. `name: string (unique)`
 2. `description: [string]`
-3. `paths: {string: storypoint_id}`
+3. `paths: {string: name}`
 4. `tasks: [task_id] (can be empty)`
 
 The description is a list of messages send by the bot to the user to tell the story. The paths map certain replies the user can give to storypoint the user will be taken by answering said reply. For example:
