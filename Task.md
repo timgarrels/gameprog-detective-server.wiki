@@ -1,10 +1,10 @@
 A task is a gameobject which can be assigned to a user, dependent on a storypoint.
 A task consists of 4 attributes:
-1. `int: id`
-2. `name: string`
-3. `description: string`
-4. `datatype_id: int`
-5. `incomplete_message: [string]`
+
+1. `name: string (unique)`
+2. `description: string`
+3. `datatype_id: int`
+4. `incomplete_message: [string]`
 
 All tasks (completed and pending ones) will be provided by the server on an endpoint. The app will fetch tasks and display them.  
 The user than has to complete the tasks to proceed in the story (cause any uncompleted task will make him get stuck in a story loop).  
