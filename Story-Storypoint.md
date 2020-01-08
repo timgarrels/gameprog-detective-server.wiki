@@ -4,7 +4,7 @@ A storypoint consists of
 1. `storypoint_id: int`
 2. `description: [string]`
 3. `paths: {string: storypoint_id}`
-4. `tasks: [Task] (can be empty)`
+4. `tasks: [task_id] (can be empty)`
 5. `loop_message: string (optional, necessary if tasks is not empty)`
 
 The description is a list of messages send by the bot to the user to tell the story. The paths map certain replies the user can give to storypoint the user will be taken by answering said reply. For example:
