@@ -4,7 +4,9 @@
 
     "story_points": {
         "story_point_name": {
-            "description": "string",
+            "description": [
+                "string",
+            ],
             "paths": {
                 "string": "story_point_name",
             },
