@@ -3,7 +3,7 @@ A task consists of 4 attributes:
 
 1. `name: string (unique)`
 2. `description: string`
-3. `datatype_id: int`
+3. `datatype: string`
 4. `incomplete_message: [string]`
 
 All tasks (completed and pending ones) will be provided by the server on an endpoint. The app will fetch tasks and display them.  
