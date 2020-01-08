@@ -4,7 +4,7 @@ A task consists of 4 attributes:
 1. `name: string (unique)`
 2. `description: string`
 3. `datatype: string`
-4. `incomplete_message: [string]`
+4. `incomplete_message: string`
 
 All tasks (completed and pending ones) will be provided by the server on an endpoint. The app will fetch tasks and display them.  
 The user than has to complete the tasks to proceed in the story (cause any uncompleted task will make him get stuck in a story loop).  
