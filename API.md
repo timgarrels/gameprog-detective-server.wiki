@@ -20,7 +20,7 @@ Response:
 #### List user data
 - [x] Implemented in Server
 
-Lists all data available for a user (currently only the userId)
+Lists all data available for a user
 
 URL: `/user/<userId>`  
 Param: `userId: int`    
@@ -31,16 +31,6 @@ Response:
     "userId": int
 }
 ```
-
-#### Needs User Data
-- [X] Implemented in App
-- [ ] Implemented in Server
-
-returns if user data is needed and which  
-
-URL: `/user/<userid>/needs_data`  
-Param: `userId: int`  
-Response: `calendar` | `contacts` | `location` | `no` (any other string)  
 
 #### Register telegram handle for user
 - [x] Implemented in Server
@@ -68,7 +58,7 @@ Response:
 
 #### Post spied User Data
 - [x] Implemented in Server
-- [ ] Implemented in Àpp
+- [X] Implemented in App
 - [ ] Implemented in Bot
 
 Post json data about a user  
@@ -118,3 +108,39 @@ Response:
     "text": string
 }]
 ```
+
+### Tasks
+
+#### List Tasks
+- [ ] Implemented in Server
+- [X] Implemented in App
+
+URL: `/user/<userId>/tasks`   
+Param: `userId: int`  
+Response:
+```json
+[Task]
+```
+
+#### Is Task finished
+- [ ] Implemented in Server
+- [X] Implemented in App
+
+URL: `/user/<userId>/task/<taskId>/finished`   
+Param: `userId: int`  
+Param: `taskId: int`   
+Response:
+```json
+"true" | "false"
+```
+
+### Firebase
+
+#### Update Firebase Token
+- [ ] Implemented in Server
+- [X] Implemented in App
+
+URL: `/user/<userId>/fbtoken/<fbtoken>`   
+Param: `userId: int`  
+Param: `fbtoken: string`  
+
