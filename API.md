@@ -57,26 +57,7 @@ Response:
 ### Spied User Data
 
 #### Post spied User Data
-- [x] Implemented in Server
-- [X] Implemented in App
-- [ ] Implemented in Bot
-
-Post json data about a user  
-URL: `POST`: `user/<userId>/data'  
-Param: `userId: int`  
-Body:
-```json
-{
-    "origin": "app" || "bot",
-    "data": {
-        "contacts"?: [{
-            "firstname": string,
-            "lastname": string}]
-    }
-}
-```
-
-Response: `Status(200)` is successful, `Status(400)` else-wise
+See #22
 
 #### Get spied User Data
 - [x] Implemented in Server
