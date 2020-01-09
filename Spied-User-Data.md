@@ -1,9 +1,31 @@
 # Contact
 ``` json
-todo: format of data send by app
+{
+  "displayNamePrimary": string,
+  "homeAddress": string,
+  "email": string,
+  "organisation": string,
+  "birthday": string,
+  "phoneNumbers": [string]
+}
 ```
+(Some values might be empty if not present)
 
 # Location
 ``` json
-todo: format of data send by app
+{
+  "longitude": double,
+  "latitude": double,
+  "time": long
+}
+```
+
+# CalendarEvent
+``` json
+{
+  "title": string,
+  "eventLocation": string,
+  "startInUTCMilliseconds": long,
+  "endInUTCMilliseconds": long
+}
 ```
