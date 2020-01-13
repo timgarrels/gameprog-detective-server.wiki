@@ -1,6 +1,6 @@
 ``` json
 {
-    "start_storypoint": "story_point_name",
+    "start_point": "story_point_name",
 
     "story_points": {
         "story_point_name": {
