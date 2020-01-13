@@ -4,10 +4,10 @@ from app import db
 
 
 # Task Validation Method Implementation
-def validation_method_1():
+def validation_method_1(user_id):
     return True
 
-def validation_method_2():
+def validation_method_2(user_id):
     return False
 
 # Task Validation Lookup Table
@@ -17,10 +17,10 @@ task_validation_lookup = {"task_name_1": validation_method_1,
 
 
 # Placeholder Method Implementation
-def placeholder_method_1():
+def placeholder_method_1(user_id):
     return "Filler"
 
-def placeholder_method_2():
+def placeholder_method_2(user_id):
     return db.User.query.filter_by("something")[0]
 
 # Placeholder Lookup Table
