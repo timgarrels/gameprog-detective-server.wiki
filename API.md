@@ -2,13 +2,21 @@
 
 ### User
 
+#### Reset user
+Resets all game progress of a user (but not collected data)
+URL: `/user/<user_id>/reset`  
+Response:
+``` json
+User was reset
+```
+
 #### Create user
 - [x] Implemented in Server
 - [x] Implemented in App
 
 Creates a new unique user in the DB and returns the userId
 
-URL: `/user/create`  
+URL: `/user/create`    
 Response:
 ```json
 {
