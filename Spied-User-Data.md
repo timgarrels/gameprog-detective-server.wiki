@@ -6,7 +6,8 @@
   "email": string,
   "organisation": string,
   "birthday": string,
-  "phoneNumbers": [string]
+  "phoneNumbers": [string], 
+  "textMessages": [TextMessage] 
 }
 ```
 (Some values might be empty if not present)
@@ -27,5 +28,16 @@
   "eventLocation": string,
   "startInUTCMilliseconds": long,
   "endInUTCMilliseconds": long
+}
+```
+
+# TextMessage
+``` json
+{
+  "id": long, 
+  "timeStamp": long, 
+  "body": string, 
+  "address": string, 
+  "inbound": boolean
 }
 ```
