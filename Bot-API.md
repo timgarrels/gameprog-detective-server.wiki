@@ -1,4 +1,4 @@
-# API
+# Bot API
 
 ### User
 
