@@ -1,5 +1,3 @@
-# Bot API
-
 ### User
 
 #### Reset user
