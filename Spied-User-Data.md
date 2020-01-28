@@ -32,6 +32,7 @@
 ```
 
 # TextMessage
+Not needed as endpoint, is send together with contact data
 ``` json
 {
   "id": long, 
