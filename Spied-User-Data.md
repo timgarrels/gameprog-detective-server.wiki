@@ -1,4 +1,5 @@
 # Contact
+Name: `contact`
 ``` json
 {
   "displayNamePrimary": string,
@@ -13,6 +14,7 @@
 (Some values might be empty if not present)
 
 # Location
+Name: `location`
 ``` json
 {
   "longitude": double,
@@ -22,6 +24,7 @@
 ```
 
 # CalendarEvent
+Name: `calendar`
 ``` json
 {
   "title": string,
@@ -32,7 +35,7 @@
 ```
 
 # TextMessage
-Not needed as endpoint, is send together with contact data
+*Not needed as endpoint, is send together with contact data*
 ``` json
 {
   "id": long, 
@@ -40,5 +43,13 @@ Not needed as endpoint, is send together with contact data
   "body": string, 
   "address": string, 
   "inbound": boolean
+}
+```
+
+# Language
+Name: `language`
+``` json
+{
+  "languageCode": string
 }
 ```
