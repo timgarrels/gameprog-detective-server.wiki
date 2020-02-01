@@ -1,13 +1,31 @@
 ### Story
 
-#### get current bot messages
-- [ ] implemented in Server
-- [ ] implemented in Bot
+#### get current story point description
+- [x] implemented in Server
+- [x] implemented in Bot
 Get the bot messages for the current Story point
-URL: `/users/<user_id>/bot-messages`
+URL: `/users/<user_id>/story/current-story-point/description`
 Response:
 ``` json
 ["<message_1>", "<message_2>", ...]
 ```
 
-WIP
+#### get current user replies
+- [x] implemented in Server
+- [x] implemented in Bot
+Get the possible replies for the user
+URL: `/users/<user_id>/story/current-story-point/user-replies`
+Response:
+``` json
+["<reply_1>", "<reply_2>", ...]
+```
+
+#### proceed the story
+- [x] implemented in Server
+- [x] implemented in Bot
+Send a user reply and (maybe) proceed the story, get new bot messsages
+URL: `/users/<user_id>/story/proceed?reply=<user_reply>`
+Response:
+``` json
+{"validReply": true | false, "newMessages": ["<message_1>", "<message_2>", ...]}
+```
