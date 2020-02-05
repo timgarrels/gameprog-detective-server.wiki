@@ -18,3 +18,9 @@ Body (`application/json`):
 ``` json
 [Task]
 ```
+
+### Get Telegram Access Code
+Tells the App to fetch the Telegram Access Code from its most recent SMS.
+The App will Response at the `telegramCode` Endpoint.   
+URL: `https://us-central1-detectivegame-1053a.cloudfunctions.net/getTelegramCode?token=<token>`  
+Body: Empty
