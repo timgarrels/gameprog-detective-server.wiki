@@ -63,7 +63,17 @@ Response:
 ### Spied User Data
 
 #### Post spied User Data
-See #22
+- [x] Implemented in Server
+
+Post json data about a user
+URL: `user/<userId>/data/<datatype>` 
+Param: `userId: int`  
+Param: `datatype: string`  
+
+Expects an array of datatypes as json.  
+Response:  
+`Added {} new entries to db".format(amount of added data)), 200`
+
 
 #### Get spied User Data
 - [x] Implemented in Server
