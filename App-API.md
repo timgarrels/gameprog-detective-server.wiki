@@ -2,7 +2,7 @@
 
 #### Reset user
 Resets all game progress of a user (but not collected data)
-URL: `/user/<user_id>/reset`  
+URL: `/users/<user_id>/reset`  
 Response:
 ``` json
 User was reset
@@ -14,7 +14,7 @@ User was reset
 
 Creates a new unique user in the DB and returns the userId
 
-URL: `/user/create`    
+URL: `/users/create`    
 Response:
 ```json
 {
@@ -28,12 +28,16 @@ Response:
 
 Lists all data available for a user
 
-URL: `/user/<userId>`  
+URL: `/users/<userId>`  
 Param: `userId: int`    
 Response:
 ```json
 {
-    "registerURL": string,
+    "currentStoryPoint": string,
+    "firebaseToken": string,
+    "firstname": string,
+    "handle": string,
+    "token": string,
     "userId": int
 }
 ```
@@ -44,20 +48,19 @@ Response:
 
 Creates the association between userId and a Telegram account. Last part of the register handshake
 
-URL: `/user/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`  
-Param: `telegramHandle: string`  
-Param: `telegramStartToken: string`  
-Response: `Status(200)` if successful, `Status(400)` else-wise
+URL: `/users/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`  
+Param: `handle: string`  
+Param: `token: string`  
+Param: `firstname: string`
+Response: `Status(200)` if successful, `Status(400)` otherwise
 
 #### List all existing userIds
 - [x] Implemented in Server
 
-URL: `/user/all`  
+URL: `/users`  
 Response:
 ```json
-{
-    "userIds": [int]
-}
+[user]
 ```
 
 ### Spied User Data
@@ -66,28 +69,26 @@ Response:
 - [x] Implemented in Server
 
 Post json data about a user
-URL: `user/<userId>/data/<datatype>` 
+URL: `users/<userId>/data/<datatype>` 
 Param: `userId: int`  
 Param: `datatype: string`  
 
 Expects an array of datatypes as json.  
 Response:  
-`Added {} new entries to db".format(amount of added data)), 200`
+`Added <n> new entries to db`
 
 
 #### Get spied User Data
 - [x] Implemented in Server
 
 Get json data about a user
-URL: `user/<userId>/data/<datatype>`  
+URL: `users/<userId>/data/<datatype>`  
 Param: `userId: int`  
 Param: `datatype: string`  
 Response: 
 ```json
 [{Dict representing the datatype}]
 ```
-if successful,  
-`Status(400)` else-wise
 
 ### List Clues
 - [ ] Implemented in Server
@@ -95,7 +96,7 @@ if successful,
 
 Returns discovered clues for the given userId
 
-URL: `/user/<userId>/clues`  
+URL: `/users/<userId>/clues`  
 Param: `userId: int`  
 Response:
 ```json
@@ -109,10 +110,10 @@ Response:
 ### Tasks
 
 #### List Tasks
-- [ ] Implemented in Server
+- [x] Implemented in Server
 - [X] Implemented in App
 
-URL: `/user/<userId>/tasks`   
+URL: `/users/<userId>/tasks`   
 Param: `userId: int`  
 Response:
 ```json
@@ -123,21 +124,21 @@ Response:
 - [ ] Implemented in Server
 - [X] Implemented in App
 
-URL: `/user/<userId>/task/<taskId>/finished`   
+URL: `/users/<userId>/task/<taskName>/finished`   
 Param: `userId: int`  
-Param: `taskId: int`   
+Param: `taskName: string`   
 Response:
 ```json
-"true" | "false"
+true | false
 ```
 
 ### Firebase
 
 #### Update Firebase Token
-- [ ] Implemented in Server
+- [x] Implemented in Server
 - [X] Implemented in App
 
-URL: `/user/<userId>/fbtoken/<fbtoken>`   
-Param: `userId: int`  
+URL: `/users/<userId>/fbtoken/<fbtoken>`   
+Param: `userId: int`
 Param: `fbtoken: string`  
 
