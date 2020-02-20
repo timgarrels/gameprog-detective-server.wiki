@@ -19,7 +19,7 @@ Name: `location`
 {
   "longitude": double,
   "latitude": double,
-  "time": long
+  "timeInUTCMilliseconds": long
 }
 ```
 
