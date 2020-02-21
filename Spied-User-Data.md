@@ -19,7 +19,7 @@ Name: `location`
 {
   "longitude": double,
   "latitude": double,
-  "timeInUTCSeconds": long
+  "timeInUtcSeconds": long
 }
 ```
 
@@ -29,8 +29,8 @@ Name: `calendar`
 {
   "title": string,
   "eventLocation": string,
-  "startInUTCSeconds": long,
-  "endInUTCSeconds": long
+  "startInUtcSeconds": long,
+  "endInUtcSeconds": long
 }
 ```
 
@@ -39,7 +39,7 @@ Name: `calendar`
 ``` json
 {
   "id": long, 
-  "timeInUTCSeconds": long, 
+  "timeInUtcSeconds": long, 
   "body": string, 
   "address": string, 
   "inbound": boolean
