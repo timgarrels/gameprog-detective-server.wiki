@@ -39,7 +39,7 @@ Name: `calendar`
 ``` json
 {
   "id": long, 
-  "timeStamp": long, 
+  "timeInUTCMilliseconds": long, 
   "body": string, 
   "address": string, 
   "inbound": boolean
