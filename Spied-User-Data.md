@@ -53,3 +53,9 @@ Name: `language`
   "languageCode": string
 }
 ```
+
+# Image
+Name: `image`  
+Content-Type: `multipart/form-data`  
+Content-Disposition: `form-data; name="upload"; filename="stolen_image_2"`   
+Content-Type: `image/png`   
