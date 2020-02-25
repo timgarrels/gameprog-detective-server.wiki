@@ -54,6 +54,11 @@ Name: `language`
 }
 ```
 
+# Wait
+Name: `wait`
+This can be used to request a wait task from the app.
+It will return location data
+
 # Image
 Name: `image`  
 Content-Type: `multipart/form-data`  
