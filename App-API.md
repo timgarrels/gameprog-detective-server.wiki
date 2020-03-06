@@ -140,5 +140,14 @@ true | false
 
 URL: `/users/<userId>/fbtoken/<fbtoken>`   
 Param: `userId: int`
-Param: `fbtoken: string`  
+Param: `fbtoken: string`
 
+### Phonenumber
+
+#### Update Phonenumber
+- [x] Implemented in Server
+- [ ] Implemented in App
+
+URL: `/users/<userId>/phonenumber/<phonenumber>`   
+Param: `userId: int`
+Param: `phonenumber: string`
