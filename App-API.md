@@ -148,6 +148,16 @@ Param: `fbtoken: string`
 - [x] Implemented in Server
 - [ ] Implemented in App
 
-URL: `/users/<userId>/phonenumber/<phonenumber>`   
+URL: POST `/users/<userId>/phonenumber/<phonenumber>`   
 Param: `userId: int`
 Param: `phonenumber: string`
+
+### Accesscode
+
+#### Update Accesscode
+- [x] Implemented in Server
+- [ ] Implemented in App
+
+URL: POST `/users/<userId>/telegram-code/<code>`   
+Param: `userId: int`
+Param: `code: string`
