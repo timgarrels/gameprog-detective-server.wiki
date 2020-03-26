@@ -3,7 +3,8 @@
 #### Reset user
 Resets all game progress of a user (but not collected data)
 
-URL: `/users/<user_id>/reset`
+Methods: `PATCH`, URL: `/users/<user_id>/reset`
+
 Response:
 ``` json
 User was reset
@@ -15,7 +16,8 @@ User was reset
 
 Creates a new unique user in the DB and returns the userId
 
-URL: `/users/create`    
+Methods: `POST`, URL: `/users/create`
+
 Response:
 ```json
 {
@@ -29,8 +31,10 @@ Response:
 
 Lists all data available for a user
 
-URL: `/users/<userId>`  
-Param: `userId: int`    
+Methods: `GET`, URL: `/users/<userId>`
+
+Param: `userId: int`
+
 Response:
 ```json
 {
@@ -49,16 +53,19 @@ Response:
 
 Creates the association between userId and a Telegram account. Last part of the register handshake
 
-URL: `/users/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`  
+Methods: `PATCH`, URL: `/users/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`
+
 Param: `handle: string`  
 Param: `token: string`  
 Param: `firstname: string`
+
 Response: `Status(200)` if successful, `Status(400)` otherwise
 
 #### List all existing userIds
 - [x] Implemented in Server
 
-URL: `/users`  
+Methods: `GET`, URL: `/users`
+
 Response:
 ```json
 [user]
@@ -70,7 +77,9 @@ Response:
 - [x] Implemented in Server
 
 Post json data about a user
-URL: `users/<userId>/data/<datatype>` 
+
+Methods: `POST`, URL: `users/<userId>/data/<datatype>` 
+
 Param: `userId: int`  
 Param: `datatype: string`  
 
@@ -83,7 +92,9 @@ Response:
 - [x] Implemented in Server
 
 Get json data about a user
-URL: `users/<userId>/data/<datatype>`  
+
+Methods: `GET`, URL: `users/<userId>/data/<datatype>` 
+ 
 Param: `userId: int`  
 Param: `datatype: string`  
 Response: 
@@ -114,20 +125,24 @@ Response:
 - [x] Implemented in Server
 - [X] Implemented in App
 
-URL: `/users/<userId>/tasks`   
-Param: `userId: int`  
+Methods: `GET`, URL: `/users/<userId>/tasks`
+
+Param: `userId: int`
+
 Response:
 ```json
 [Task]
 ```
 
 #### Is Task finished
-- [ ] Implemented in Server
+- [x] Implemented in Server
 - [X] Implemented in App
 
-URL: `/users/<userId>/task/<taskName>/finished`   
-Param: `userId: int`  
-Param: `taskName: string`   
+Methods: `PUT`, URL: `/users/<userId>/task/<taskName>/finished`   
+
+Param: `userId: int`
+Param: `taskName: string`
+ 
 Response:
 ```json
 true | false
@@ -139,7 +154,8 @@ true | false
 - [x] Implemented in Server
 - [X] Implemented in App
 
-URL: `/users/<userId>/fbtoken/<fbtoken>`   
+Methods: `PUT`, URL: `/users/<userId>/fbtoken/<fbtoken>`
+
 Param: `userId: int`
 Param: `fbtoken: string`
 
@@ -147,9 +163,10 @@ Param: `fbtoken: string`
 
 #### Update Phonenumber
 - [x] Implemented in Server
-- [ ] Implemented in App
+- [x] Implemented in App
 
-URL: `POST /users/<userId>/phonenumber/<phonenumber>`   
+Methods: `PUT`, URL: `/users/<userId>/phonenumber/<phonenumber>`   
+
 Param: `userId: int`
 Param: `phonenumber: string`
 
@@ -157,8 +174,9 @@ Param: `phonenumber: string`
 
 #### Update Accesscode
 - [x] Implemented in Server
-- [ ] Implemented in App
+- [x] Implemented in App
 
-URL: `POST /users/<userId>/telegram-code/<code>`   
+Methods: `PUT`, URL: `/users/<userId>/telegram-code/<code>`
+
 Param: `userId: int`
 Param: `code: string`
