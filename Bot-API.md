@@ -1,3 +1,14 @@
+### Registration
+
+#### register telegram handle for a user
+- [x] implemented in Server
+- [x] implemented in Bot
+Post token provided to the app along with telegram handle to connect user id and handle
+
+Methods: `PATCH`, URL: `/users/register`
+
+Response: Status(`200`) on success, Status(`400`) otherwise
+
 ### Story
 
 #### get current story point description
