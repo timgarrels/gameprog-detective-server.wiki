@@ -102,23 +102,6 @@ Response:
 [{Dict representing the datatype}]
 ```
 
-### List Clues
-- [ ] Implemented in Server
-- [ ] Implemented in App
-
-Returns discovered clues for the given userId
-
-URL: `/users/<userId>/clues`  
-Param: `userId: int`  
-Response:
-```json
-[{
-    "personalized": bool,
-    "name": string,
-    "text": string
-}]
-```
-
 ### Tasks
 
 #### List Tasks
