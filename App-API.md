@@ -2,7 +2,8 @@
 
 #### Reset user
 Resets all game progress of a user (but not collected data)
-URL: `/users/<user_id>/reset`  
+
+URL: `/users/<user_id>/reset`
 Response:
 ``` json
 User was reset
