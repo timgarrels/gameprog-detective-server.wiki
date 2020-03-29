@@ -7,7 +7,6 @@ A task consists of 5 attributes (plus some internal ones):
     "name": string,
     "description": string,
     "datatype": string,
-    "fulfillButtonText": string,
     "permissionExplanation": string
 }
 ```
