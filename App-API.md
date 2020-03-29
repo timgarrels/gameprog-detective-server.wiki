@@ -1,3 +1,5 @@
+The API provided by the server used by the app.
+
 ### User
 
 #### Reset user
