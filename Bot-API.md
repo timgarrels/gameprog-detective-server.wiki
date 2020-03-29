@@ -1,3 +1,5 @@
+The API provided by the server used by the bot.
+
 ### Registration
 
 #### register telegram handle for a user
