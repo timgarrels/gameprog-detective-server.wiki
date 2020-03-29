@@ -7,11 +7,18 @@ A storypoint consists of
 4. `tasks: [task_name] (can be empty)`
 5. `actions: [action_name] (can be empty)`
 
-The description is a list of messages send by the bot to the user to tell the story. The paths map certain replies the user can give to storypoint the user will be taken by answering said reply. For example:
-```
-storypoint(1, "Start point", {"left": 2, "right": 3}, [])
-storypoint(2, "Left point", {"back": 1}, [])
-storypoint(3, "Right point", {"back": 1}, [])
+The description is a list of messages send by the bot to the user to tell the story. The paths map certain replies the user can give to storypoint the user will be taken by answering said reply. For example see this snippet of `story.json`:
+``` json
+"observe_or_arrest": {
+    "description": [
+        "Das sind wunderbare Neuigkeiten, ich bin stolz auf Sie!",
+        "Was denken Sie, sollten wir die Verdächtige Person zunächst beobachten, oder direkt verhaften?"
+    ],
+    "paths": {
+        "Sofort verhaften, der Fall ist klar wir sollten keine Zeit verlieren": "arrest_suspect",
+        "Wir sollten nicht voreilig handeln, ich würde sie gerne noch etwas beobachten": "observe_suspect"
+    }
+},
 ```
 
 A initial storypoint is assigned on user creation.
