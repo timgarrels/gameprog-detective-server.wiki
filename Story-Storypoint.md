@@ -23,6 +23,6 @@ The description is a list of messages send by the bot to the user to tell the st
 
 A initial storypoint is assigned on user creation.
 
-If a storypoints `tasks` list contains uncomplete tasks, the bot will reply a `incomplete_message` stored in such a task object on each reply the user gives (the loop).
+If a storypoint's `tasks` list contains incomplete tasks, the bot will reply a `incomplete_message` stored in such a task object on each reply the user gives (the loop). See [Task](https://github.com/EatingBacon/gameprog-detective-server/wiki/Task)
 
 Note: Dynamic Storypoint linking is not possible with this specification
