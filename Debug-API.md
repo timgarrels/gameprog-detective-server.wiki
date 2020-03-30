@@ -38,6 +38,7 @@ Methods: `GET`, URL: `/users/<user_id>/story/current-story-point`
 
 #### set current story point
 Methods: `PUT`, URL: `/users/<user_id>/story/current-story-point`
+
 param `set: string`
 
 #### reset story
