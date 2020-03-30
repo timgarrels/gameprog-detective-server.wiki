@@ -49,20 +49,6 @@ Response:
 }
 ```
 
-#### Register telegram handle for user
-- [x] Implemented in Server
-- [x] Implemented in Bot
-
-Creates the association between userId and a Telegram account. Last part of the register handshake
-
-Methods: `PATCH`, URL: `/users/register?telegramHandle=<telegramHandle>&telegramStartToken=<telegramStartToken>`
-
-Param: `handle: string`  
-Param: `token: string`  
-Param: `firstname: string`
-
-Response: `Status(200)` if successful, `Status(400)` otherwise
-
 #### List all existing userIds
 - [x] Implemented in Server
 
