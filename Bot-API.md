@@ -2,14 +2,20 @@ The API provided by the server used by the bot.
 
 ### Registration
 
-#### register telegram handle for a user
-- [x] implemented in Server
-- [x] implemented in Bot
-Post token provided to the app along with telegram handle to connect user id and handle
+#### Register telegram account for a user
+- [x] Implemented in Server
+- [x] Implemented in Bot
+
+Creates the association between userId and a Telegram account. Last part of the register handshake
 
 Methods: `PATCH`, URL: `/users/register`
 
-Response: Status(`200`) on success, Status(`400`) otherwise
+Param: `handle: string`  
+Param: `token: string`  
+Param: `firstname: string`
+
+Response: `Status(200)` if successful, `Status(400)` otherwise
+
 
 ### Story
 
