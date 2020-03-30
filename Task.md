@@ -14,7 +14,7 @@ It's definition in `story.json` looks like this:
 - `validation_method` is used to check if the task is finished and should be a method in `story.py` and said implementation should return a bool on call
 
 ## App-side API
-The app-side task API consists of 4 attributes (plus some internal ones):
+The app-side task API only data relevant for the App:
 
 ```json
 {
