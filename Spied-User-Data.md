@@ -62,5 +62,5 @@ It will return location data
 # Image
 Name: `image`  
 Content-Type: `multipart/form-data`  
-Content-Disposition: `form-data; name="upload"; filename="stolen_image_2"`   
+Content-Disposition: `form-data; name="image"; filename="stolen_image.png"`   
 Content-Type: `image/png`   
