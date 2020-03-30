@@ -65,21 +65,6 @@ Expects an array of datatypes as json.
 Response:  
 `Added <n> new entries to db`
 
-
-#### Get spied User Data
-- [x] Implemented in Server
-
-Get json data about a user
-
-Methods: `GET`, URL: `users/<userId>/data/<datatype>` 
- 
-Param: `userId: int`  
-Param: `datatype: string`  
-Response: 
-```json
-[{Dict representing the datatype}]
-```
-
 ### Tasks
 
 #### Is Task finished
