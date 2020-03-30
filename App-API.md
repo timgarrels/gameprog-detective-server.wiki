@@ -123,7 +123,7 @@ Response:
 - [x] Implemented in Server
 - [X] Implemented in App
 
-Methods: `PUT`, URL: `/users/<userId>/task/<taskName>/finished`   
+Methods: `GET`, URL: `/users/<userId>/task/<taskName>/finished`   
 
 Param: `userId: int`
 Param: `taskName: string`
