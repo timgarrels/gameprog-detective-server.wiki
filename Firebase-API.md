@@ -1,13 +1,6 @@
 # Firebase API
 
-### New Clue
-Shows a Notification for the new Clue. Will not store it, since `getClues` will be called by the App on start anyway.   
-URL: `https://us-central1-detectivegame-1053a.cloudfunctions.net/newClue?token=<token>`    
-Param: `token` (string)    
-Body (`application/json`):
-``` json
-Clue
-```
+[Firebase Code](https://gist.github.com/Paulpanther/b1c5c69e4f769be6fb5794ca6481657b)
 
 ### New Tasks
 Deletes all old Tasks, sets these as the new Tasks.
