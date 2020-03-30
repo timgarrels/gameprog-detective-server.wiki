@@ -21,10 +21,11 @@ The app-side task API consists of 4 attributes (plus some internal ones):
     "name": string,
     "description": string,
     "datatype": string,
-    "permissionExplanation": string
+    "permissionExplanation": string,
+    "finished": boolean
 }
 ```
 
 The purpose of tasks is to get the user to give us permissions in the app.
 When a user reaches a story point with a task, the task will be added to the database and sent to the app.
-As long as the task isn't completed, the user cannot progress the story. To complete the task, the user has to do the required action (e.g. go to a location) and then press the complete button, which will lead to the app asking for permission to access e.g. gps, sending the requested datatype and then asking the server if the task is finished.
+As long as the task isn't completed, the user cannot progress the story. To complete the task, the user has to do the required action (e.g. go to a location) and then press the task, which will lead to the app asking for permission to access e.g. gps, sending the requested datatype and then asking the server if the task is finished.
