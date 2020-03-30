@@ -49,16 +49,6 @@ Response:
 }
 ```
 
-#### List all existing userIds
-- [x] Implemented in Server
-
-Methods: `GET`, URL: `/users`
-
-Response:
-```json
-[user]
-```
-
 ### Spied User Data
 
 #### Post spied User Data
@@ -92,24 +82,11 @@ Response:
 
 ### Tasks
 
-#### List Tasks
-- [x] Implemented in Server
-- [X] Implemented in App
-
-Methods: `GET`, URL: `/users/<userId>/tasks`
-
-Param: `userId: int`
-
-Response:
-```json
-[Task]
-```
-
 #### Is Task finished
 - [x] Implemented in Server
 - [X] Implemented in App
 
-Methods: `GET`, URL: `/users/<userId>/task/<taskName>/finished`   
+Methods: `GET`, URL: `/users/<userId>/tasks/<taskName>/finished`   
 
 Param: `userId: int`
 Param: `taskName: string`
